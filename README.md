@@ -7,7 +7,7 @@
 
 **Cybersecurity specialist in Portugal. I build security tooling and detection, with tests and CI.**
 
-Currently at CROSS-INTEL. Before security, the Portuguese Special Forces (Comandos). The code below is public, and the pinned repositories sit right under this page.
+Most recently at CROSS-INTEL. Before security, the Portuguese Special Forces (Comandos). Open to new cybersecurity roles in Portugal, on-site, hybrid or remote. The code below is public, and the pinned repositories sit right under this page.
 
 [LinkedIn](https://linkedin.com/in/cmdmiguelsousa) | [TryHackMe](https://tryhackme.com/p/LexLucas) | [HackerOne](https://hackerone.com/lexlucas126)
 
@@ -40,6 +40,8 @@ Local, case-centric OSINT tool with consent gates, a hash-chained audit log and 
 </tr>
 </table>
 
+Websites I built and secured, both rated A+ on Security Headers: [15 Arte](https://www.15arte.com) and [Byebite](https://byebite.pages.dev).
+
 ## Team labs
 
 - **[Purple Team Security Exercise](https://github.com/CMD126/Purple-Team-Project):** Active Directory lab with attack and detection on Elastic SIEM. The analysis found evidence of 6 of 14 mapped ATT&CK techniques (43%) and documented the gaps, including the LSASS dump. My part: I restructured the repository and wrote the red, blue and purple team documentation.
@@ -56,6 +58,8 @@ Also used in labs: Kali Linux, Burp Suite, Metasploit, Wireshark, Suricata.
 <summary>Certifications and training</summary>
 
 - CRTA
+- Segura® PAM Core Intermediate
+- Segura® PAM Core Basic
 - Segura® Deployment
 - Ethical Hacking Penetration Testing
 - Ethical Hacking Python
