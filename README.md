@@ -1,9 +1,19 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-    <img src="assets/banner.svg" alt="Commit graph of the CMD126 repositories: one lane per repository, all converging on HEAD." width="830">
-  </picture>
-</p>
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.15arte.com"><img src="assets/site-15arte.jpg" alt="Homepage of the 15 Arte website"></a><br>
+<b><a href="https://www.15arte.com">15 Arte</a></b><br>
+Website for a handmade wood and resin studio, with a 3D furniture configurator and a laser engraving simulator.
+</td>
+<td width="50%" valign="top">
+<a href="https://byebite.pages.dev"><img src="assets/site-byebite.jpg" alt="Homepage of the Byebite website"></a><br>
+<b><a href="https://byebite.pages.dev">Byebite</a></b><br>
+Pre-launch website for a pet treats startup, with no JavaScript and no cookies.
+</td>
+</tr>
+</table>
+
+<p align="center"><sub>Websites I built and secured. Both rated A+ on Security Headers.</sub></p>
 
 **Cybersecurity specialist in Portugal. I build security tooling and detection, with tests and CI.**
 
@@ -39,8 +49,6 @@ Local, case-centric OSINT tool with consent gates, a hash-chained audit log and 
 </td>
 </tr>
 </table>
-
-Websites I built and secured, both rated A+ on Security Headers: [15 Arte](https://www.15arte.com) and [Byebite](https://byebite.pages.dev).
 
 ## Team labs
 
